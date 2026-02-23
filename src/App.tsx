@@ -628,7 +628,7 @@ export default function App() {
           <section data-background-color="#00040F">
             <video
               className="slide-video-bg"
-              autoPlay loop muted playsInline
+              autoPlay loop muted playsInline data-autoplay
               src="/wave-bg.mp4"
             />
             <div className="slide-video-overlay"></div>
@@ -880,7 +880,7 @@ export default function App() {
           <section data-background-color="#00040F">
             <video
               className="slide-video-bg"
-              autoPlay loop muted playsInline
+              autoPlay loop muted playsInline data-autoplay
               src="/wave-bg.mp4"
             />
             <div className="slide-video-overlay"></div>
@@ -1034,7 +1034,7 @@ export default function App() {
           <section data-background-color="#00040F">
             <video
               className="slide-video-bg"
-              autoPlay loop muted playsInline
+              autoPlay loop muted playsInline data-autoplay
               src="/wave-bg.mp4"
             />
             <div className="slide-video-overlay"></div>
